@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,12 +9,18 @@
 :root{--brown:#0b2545;--cream:#e8f1fb;--paper:#f5f9ff;--beige:#b8d4f0;--ink:#0b2545}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
+html[data-lang="en"] .fr,html[data-lang="en"] .pt,
+html[data-lang="fr"] .en,html[data-lang="fr"] .pt,
+html[data-lang="pt"] .en,html[data-lang="pt"] .fr{display:none!important}
 body{font-family:Lora,serif;color:var(--ink);background:var(--paper)}
 h1,h2,h3{font-family:'Cormorant Garamond',serif;text-transform:uppercase;line-height:1}
 .script{font-family:'Homemade Apple',cursive}
 .hand{font-family:Caveat,cursive;font-size:1.3rem}
-nav{position:sticky;top:0;z-index:9;background:var(--brown);display:flex;gap:18px;padding:12px 20px;overflow-x:auto;white-space:nowrap}
+nav{position:sticky;top:0;z-index:9;background:var(--brown);display:flex;gap:18px;padding:12px 20px;overflow-x:auto;white-space:nowrap;align-items:center}
 nav a{color:var(--cream);text-decoration:none;font-family:Caveat,cursive;font-size:1.25rem}
+.lang{display:flex;gap:6px;flex-shrink:0;position:sticky;left:0;background:var(--brown);padding-right:12px;z-index:2}
+.lang button{background:transparent;color:var(--cream);border:1px solid var(--cream);border-radius:14px;padding:1px 11px;font-family:Caveat,cursive;font-size:1.15rem;cursor:pointer}
+.lang button.on{background:var(--cream);color:var(--brown);font-weight:700}
 section{padding:70px 6vw}
 .dark{background:var(--brown);color:var(--cream);background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:40px 40px}
 .beige{background:var(--beige);background-image:linear-gradient(rgba(11,37,69,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(11,37,69,.08) 1px,transparent 1px);background-size:40px 40px}
@@ -50,103 +56,168 @@ footer{text-align:center;padding:50px 20px}
 <body>
 
 <nav>
-<a href="#inicio">home</a><a href="#sobre">about me</a><a href="#formacao">education</a><a href="#experiencia">experience</a><a href="#projetos">projects</a><a href="#voluntariado">volunteering</a><a href="#contato">contact</a>
+<div class="lang"><button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="pt">PT</button></div>
+<a href="#inicio"><span class="en">home</span><span class="fr">accueil</span><span class="pt">início</span></a>
+<a href="#sobre"><span class="en">about me</span><span class="fr">à propos</span><span class="pt">sobre mim</span></a>
+<a href="#formacao"><span class="en">education</span><span class="fr">formation</span><span class="pt">formação</span></a>
+<a href="#experiencia"><span class="en">experience</span><span class="fr">expérience</span><span class="pt">experiência</span></a>
+<a href="#projetos"><span class="en">projects</span><span class="fr">projets</span><span class="pt">projetos</span></a>
+<a href="#voluntariado"><span class="en">volunteering</span><span class="fr">bénévolat</span><span class="pt">voluntariado</span></a>
+<a href="#contato"><span class="en">contact</span><span class="fr">contact</span><span class="pt">contato</span></a>
 </nav>
 
 <section id="inicio" class="dark">
   <div class="badge">
     <span class="star" style="top:-18px;left:10px">★</span>
     <div style="flex:1;min-width:240px">
-      <h1>Portfolio</h1>
+      <h1><span class="en">Portfolio</span><span class="fr">Portfolio</span><span class="pt">Portfólio</span></h1>
       <div class="script">Erika Calasans</div>
-      <p class="hand" style="margin-top:10px">Electrical Engineering · Renewable Energy · Natal/RN 🇧🇷 🇫🇷</p>
+      <p class="hand" style="margin-top:10px"><span class="en">Electronic &amp; Electrical Engineering</span><span class="fr">Génie électronique et électrique</span><span class="pt">Engenharia Eletrônica e Elétrica</span> · Natal/RN 🇧🇷 🇫🇷</p>
       <div class="barcode"></div>
     </div>
-    <div class="photo" role="img" aria-label="Portrait of Erika Calasans" style="background-image:url(foto.JPG);background-size:cover;background-position:center 20%"></div>
+    <div class="photo" role="img" aria-label="Erika Calasans" style="background-image:url(foto.JPG);background-size:cover;background-position:center 20%"></div>
   </div>
 </section>
 
 <section id="sobre" class="dark" style="padding-top:20px">
   <div class="about">
     <div>
-      <h2 class="script" style="text-transform:none;font-size:3.2rem">Hey, I'm Erika</h2>
-      <p>I'm 22, from Natal/RN, and I'm studying Electrical Engineering at UFRN, with a dual degree at ENSEEIHT (France).</p>
-      <p>I do research and work on renewable energy and low-carbon hydrogen, but I'm also into assistive robotics, rockets, and bringing engineering into schools.</p>
-      <p>I believe good science is science that reaches people. <i>[Edit this text in your own voice!]</i></p>
-      <div class="note hand">interests: [write here] ✨</div>
+      <h2 class="script" style="text-transform:none;font-size:3.2rem"><span class="en">Hey, I'm Erika</span><span class="fr">Salut, moi c'est Erika</span><span class="pt">Oi, eu sou a Erika</span></h2>
+      <p>
+        <span class="en">I'm 22, from Natal/RN, and I'm studying Electrical Engineering at UFRN, with a dual degree at ENSEEIHT (France).</span>
+        <span class="fr">J'ai 22 ans, je viens de Natal/RN et j'étudie le génie électrique à l'UFRN, avec un double diplôme à l'ENSEEIHT (France).</span>
+        <span class="pt">Tenho 22 anos, sou de Natal/RN e estudo Engenharia Elétrica na UFRN, com duplo diploma na ENSEEIHT (França).</span>
+      </p>
+      <p>
+        <span class="en">I do research and work on renewable energy and low-carbon hydrogen, but I'm also into assistive robotics, rockets, and bringing engineering into schools.</span>
+        <span class="fr">Je fais de la recherche et je travaille sur les énergies renouvelables et l'hydrogène bas carbone, mais j'aime aussi la robotique d'assistance, les fusées et l'idée d'amener l'ingénierie dans les écoles.</span>
+        <span class="pt">Faço pesquisa e trabalho com energias renováveis e hidrogênio de baixo carbono, mas também gosto de robótica assistiva, foguetes e de levar a engenharia para dentro das escolas.</span>
+      </p>
+      <p>
+        <span class="en">I believe good science is science that reaches people.</span>
+        <span class="fr">Je crois que la bonne science est celle qui arrive jusqu'aux gens.</span>
+        <span class="pt">Acredito que ciência boa é a que chega nas pessoas.</span>
+      </p>
+      <div class="note hand">
+        <span class="en">interests: communication systems, electronics, aerospace &amp; astrophysics ✨</span>
+        <span class="fr">centres d'intérêt : systèmes de communication, électronique, aérospatiale et astrophysique ✨</span>
+        <span class="pt">interesses: sistemas de comunicação, eletrônica, aeroespacial e astrofísica ✨</span>
+      </div>
     </div>
     <div class="table">
-      <h3 style="font-size:1.8rem;margin-bottom:10px">Profile</h3>
-      <div><b>Name</b>Erika Fernandes Calasans</div>
-      <div><b>Location</b>Natal/RN, Brazil</div>
-      <div><b>Age</b>22</div>
-      <div><b>Field</b>[your field of work]</div>
-      <div><b>Languages</b>Portuguese (native) · English (fluent) · French (intermediate)</div>
-      <div><b>Focus</b>Solar, wind, green H₂, robotics</div>
+      <h3 style="font-size:1.8rem;margin-bottom:10px"><span class="en">Profile</span><span class="fr">Profil</span><span class="pt">Perfil</span></h3>
+      <div><b><span class="en">Name</span><span class="fr">Nom</span><span class="pt">Nome</span></b><span>Erika Fernandes Calasans</span></div>
+      <div><b><span class="en">Location</span><span class="fr">Lieu</span><span class="pt">Local</span></b><span><span class="en">Natal/RN, Brazil</span><span class="fr">Natal/RN, Brésil</span><span class="pt">Natal/RN, Brasil</span></span></div>
+      <div><b><span class="en">Age</span><span class="fr">Âge</span><span class="pt">Idade</span></b><span><span class="en">22</span><span class="fr">22 ans</span><span class="pt">22 anos</span></span></div>
+      <div><b><span class="en">Field</span><span class="fr">Domaine</span><span class="pt">Área</span></b><span><span class="en">Electronic &amp; electrical engineering</span><span class="fr">Génie électronique et électrique</span><span class="pt">Engenharia eletrônica e elétrica</span></span></div>
+      <div><b><span class="en">Languages</span><span class="fr">Langues</span><span class="pt">Línguas</span></b><span><span class="en">Portuguese (native) · English (C1) · French (B1)</span><span class="fr">Portugais (langue maternelle) · Anglais (C1) · Français (B1)</span><span class="pt">Português (nativo) · Inglês (C1) · Francês (B1)</span></span></div>
+      <div><b><span class="en">Focus</span><span class="fr">Focus</span><span class="pt">Foco</span></b><span><span class="en">Solar, wind, green H₂, robotics</span><span class="fr">Solaire, éolien, H₂ vert, robotique</span><span class="pt">Solar, eólica, H₂ verde, robótica</span></span></div>
     </div>
   </div>
 </section>
 
 <section id="formacao">
-  <h2>Education</h2>
+  <h2><span class="en">Education</span><span class="fr">Formation</span><span class="pt">Formação</span></h2>
   <div class="grid">
-    <div class="card"><div class="tape"></div><h3>Electrical Engineering</h3><span class="tag">UFRN</span><p>Bachelor's degree in Electrical Engineering.</p></div>
-    <div class="card"><div class="tape"></div><h3>Dual Degree</h3><span class="tag">ENSEEIHT · France</span><p>Parcours Électronique / SYSCOM (electronics and communication systems). Brazil/France.</p></div>
-    <div class="card"><div class="tape"></div><h3>High School</h3><span class="tag">Colégio Salesiano São José</span></div>
+    <div class="card"><div class="tape"></div>
+      <h3><span class="en">Electrical Engineering</span><span class="fr">Génie électrique</span><span class="pt">Engenharia Elétrica</span></h3>
+      <span class="tag">UFRN</span>
+      <p><span class="en">Bachelor's degree in Electrical Engineering.</span><span class="fr">Licence (bacharelado) en génie électrique.</span><span class="pt">Bacharelado em Engenharia Elétrica.</span></p></div>
+    <div class="card"><div class="tape"></div>
+      <h3><span class="en">Dual Degree</span><span class="fr">Double diplôme</span><span class="pt">Duplo Diploma</span></h3>
+      <span class="tag">ENSEEIHT · France</span>
+      <p><span class="en">Parcours Électronique / SYSCOM (electronics and communication systems). Brazil/France.</span><span class="fr">Parcours Électronique / SYSCOM (électronique et systèmes de communication). Brésil/France.</span><span class="pt">Parcours Électronique / SYSCOM (eletrônica e sistemas de comunicação). Brasil/França.</span></p></div>
+    <div class="card"><div class="tape"></div>
+      <h3><span class="en">High School</span><span class="fr">Lycée</span><span class="pt">Ensino Médio</span></h3>
+      <span class="tag">Colégio Salesiano São José</span></div>
   </div>
 </section>
 
 <section id="experiencia" class="beige">
-  <h2>Experience</h2>
+  <h2><span class="en">Experience</span><span class="fr">Expérience</span><span class="pt">Experiência</span></h2>
   <div class="timeline">
     <div class="item">
-      <h3>ISI-ER · SENAI Institute for Renewable Energies</h3>
-      <p class="big">Research and development</p>
+      <h3><span class="en">ISI-ER · SENAI Institute for Renewable Energies</span><span class="fr">ISI-ER · Institut SENAI des énergies renouvelables</span><span class="pt">ISI-ER · Instituto SENAI de Energias Renováveis</span></h3>
+      <p class="big"><span class="en">Research and development</span><span class="fr">Recherche et développement</span><span class="pt">Pesquisa e desenvolvimento</span></p>
       <p>
-        <span class="tag">Low-carbon H₂ production and storage</span>
-        <span class="tag">Curtailment</span><span class="tag">Solar energy</span><span class="tag">Wind energy</span>
+        <span class="tag"><span class="en">Low-carbon H₂ production and storage</span><span class="fr">Production et stockage d'H₂ bas carbone</span><span class="pt">Produção e armazenamento de H₂ de baixo carbono</span></span>
+        <span class="tag"><span class="en">Curtailment</span><span class="fr">Curtailment (écrêtement)</span><span class="pt">Curtailment</span></span>
+        <span class="tag"><span class="en">Solar energy</span><span class="fr">Énergie solaire</span><span class="pt">Energia solar</span></span>
+        <span class="tag"><span class="en">Wind energy</span><span class="fr">Énergie éolienne</span><span class="pt">Energia eólica</span></span>
       </p>
-      <p>[Add here what you did and learned: tools, results, challenges.]</p>
     </div>
     <div class="item">
       <h3>LARS / mPITI · IMD – UFRN</h3>
-      <p class="big">Academic research in assistive robotics</p>
-      <p>Embedded sensing systems for rehabilitation monitoring and mobility assistance.</p>
+      <p class="big"><span class="en">Academic research in assistive robotics</span><span class="fr">Recherche académique en robotique d'assistance</span><span class="pt">Pesquisa acadêmica em robótica assistiva</span></p>
+      <p><span class="en">Embedded sensing systems for rehabilitation monitoring and mobility assistance.</span><span class="fr">Systèmes embarqués de capteurs pour le suivi de la rééducation et l'aide à la mobilité.</span><span class="pt">Sistemas embarcados de sensoriamento para monitoramento de reabilitação e assistência à mobilidade.</span></p>
     </div>
   </div>
 </section>
 
 <section id="projetos" class="dark">
-  <h2>Projects</h2>
+  <h2><span class="en">Projects</span><span class="fr">Projets</span><span class="pt">Projetos</span></h2>
   <div class="grid">
-    <div class="card"><div class="tape"></div><h3>PETEE</h3><span class="tag">Teaching Program · Electrical Engineering UFRN</span>
-      <ul><li>Science communication on social media</li><li>Support for the academic community</li><li>Organizing events and workshops</li><li>Bringing electrical engineering to schools and the community</li></ul></div>
+    <div class="card"><div class="tape"></div><h3>PETEE</h3>
+      <span class="tag"><span class="en">Teaching Program · Electrical Engineering UFRN</span><span class="fr">Programme d'enseignement · Génie électrique UFRN</span><span class="pt">Programa de Ensino · Engenharia Elétrica UFRN</span></span>
+      <ul>
+        <li><span class="en">Science communication on social media</span><span class="fr">Vulgarisation scientifique sur les réseaux sociaux</span><span class="pt">Divulgação científica em redes sociais</span></li>
+        <li><span class="en">Support for the academic community</span><span class="fr">Soutien à la communauté académique</span><span class="pt">Auxílio à comunidade acadêmica</span></li>
+        <li><span class="en">Organizing events and workshops</span><span class="fr">Organisation d'événements et d'ateliers</span><span class="pt">Organização de eventos e workshops</span></li>
+        <li><span class="en">Bringing electrical engineering to schools and the community</span><span class="fr">Le génie électrique dans les écoles et la communauté</span><span class="pt">Levar a engenharia elétrica para as escolas e a comunidade</span></li>
+      </ul></div>
     <div class="card"><div class="tape"></div><h3>Potiguar Rocket Design</h3><span class="tag">PRD · UFRN</span>
-      <p>On the teaching committee, I bring aerospace and rocketry knowledge to public schools. 🚀</p></div>
-    <div class="card"><div class="tape"></div><h3>PV Modules</h3><span class="tag">Solar energy</span>
-      <p>Performance analysis of photovoltaic modules.</p></div>
-    <div class="card"><div class="tape"></div><h3>Renewable Systems</h3><span class="tag">Energy</span>
-      <p>Integration and optimization of renewable energy systems.</p></div>
+      <p><span class="en">On the teaching committee, I bring aerospace and rocketry knowledge to public schools. 🚀</span><span class="fr">Au sein du comité d'enseignement, j'apporte des connaissances aérospatiales et sur les fusées aux écoles publiques. 🚀</span><span class="pt">No comitê de ensino, levo conhecimento aeroespacial e de foguetes para escolas públicas. 🚀</span></p></div>
+    <div class="card"><div class="tape"></div>
+      <h3><span class="en">PV Modules</span><span class="fr">Modules PV</span><span class="pt">Módulos FV</span></h3>
+      <span class="tag"><span class="en">Solar energy</span><span class="fr">Énergie solaire</span><span class="pt">Energia solar</span></span>
+      <p><span class="en">Performance analysis of photovoltaic modules.</span><span class="fr">Analyse des performances de modules photovoltaïques.</span><span class="pt">Análise de desempenho de módulos fotovoltaicos.</span></p></div>
+    <div class="card"><div class="tape"></div>
+      <h3><span class="en">Renewable Systems</span><span class="fr">Systèmes renouvelables</span><span class="pt">Sistemas Renováveis</span></h3>
+      <span class="tag"><span class="en">Energy</span><span class="fr">Énergie</span><span class="pt">Energia</span></span>
+      <p><span class="en">Integration and optimization of renewable energy systems.</span><span class="fr">Intégration et optimisation de systèmes d'énergie renouvelable.</span><span class="pt">Integração e otimização de sistemas de energia renovável.</span></p></div>
   </div>
 </section>
 
 <section id="voluntariado">
-  <h2>Volunteering & Awards</h2>
+  <h2><span class="en">Volunteering &amp; Awards</span><span class="fr">Bénévolat &amp; Distinctions</span><span class="pt">Voluntariado &amp; Conquistas</span></h2>
   <div class="grid">
-    <div class="card" style="background:var(--cream)"><div class="tape"></div><h3>Desbravadores Club Cruzeiro do Sul</h3><span class="tag">Natal/RN</span>
-      <p>A Seventh-day Adventist Church program focused on the cultural, social, physical, and spiritual development of children and teenagers aged 10 to 15, with no religious restrictions.</p></div>
-    <div class="card" style="background:var(--cream)"><div class="tape"></div><h3>🏆 JEL Talent Award 2025</h3><span class="tag">JEL/RN · 2nd place</span>
-      <p>"Pilot Electrolysis Plant for Valorizing the Low-Carbon Hydrogen Chain".</p></div>
+    <div class="card" style="background:var(--cream)"><div class="tape"></div>
+      <h3><span class="en">Desbravadores Club Cruzeiro do Sul</span><span class="fr">Club de Desbravadores Cruzeiro do Sul</span><span class="pt">Clube de Desbravadores Cruzeiro do Sul</span></h3>
+      <span class="tag">Natal/RN</span>
+      <p><span class="en">A Seventh-day Adventist Church program focused on the cultural, social, physical, and spiritual development of children and teenagers aged 10 to 15, with no religious restrictions.</span><span class="fr">Programme de l'Église adventiste du septième jour axé sur le développement culturel, social, physique et spirituel d'enfants et d'adolescents de 10 à 15 ans, sans restriction de religion.</span><span class="pt">Programa da Igreja Adventista do Sétimo Dia voltado ao desenvolvimento cultural, social, físico e espiritual de crianças e adolescentes de 10 a 15 anos, sem restrição de religião.</span></p></div>
+    <div class="card" style="background:var(--cream)"><div class="tape"></div>
+      <h3><span class="en">🏆 JEL Talent Award 2025</span><span class="fr">🏆 Prix JEL des Talents 2025</span><span class="pt">🏆 Prêmio JEL de Talentos 2025</span></h3>
+      <span class="tag"><span class="en">JEL/RN · 2nd place</span><span class="fr">JEL/RN · 2e place</span><span class="pt">JEL/RN · 2º lugar</span></span>
+      <p><span class="en">"Pilot Electrolysis Plant for Valorizing the Low-Carbon Hydrogen Chain".</span><span class="fr">« Usine pilote d'électrolyse pour la valorisation de la chaîne de l'hydrogène bas carbone ».</span><span class="pt">"Planta Piloto de Eletrólise para Valoração da Cadeia de Hidrogênio de Baixo Carbono".</span></p></div>
   </div>
 </section>
 
 <footer id="contato" class="dark">
-  <h2 class="script" style="text-transform:none">Let's talk?</h2>
-  <a class="btn" href="curriculo.pdf">download my CV</a>
-  <a class="btn" href="mailto:seu@email.com">email</a>
-  <a class="btn" href="https://linkedin.com/in/seu-perfil">LinkedIn</a>
-  <p class="hand" style="margin-top:24px">made with love · Erika Calasans · 2026</p>
+  <h2 class="script" style="text-transform:none"><span class="en">Let's talk?</span><span class="fr">On discute ?</span><span class="pt">Vamos conversar?</span></h2>
+  <a class="btn" href="curriculo.pdf"><span class="en">download my CV</span><span class="fr">télécharger mon CV</span><span class="pt">baixar currículo</span></a>
+  <a class="btn" href="mailto:erika.fernandes.barros@gmail.com">e-mail</a>
+  <a class="btn" href="https://www.linkedin.com/in/erikafernandes19" target="_blank" rel="noopener">LinkedIn</a>
+  <p class="hand" style="margin-top:24px"><span class="en">made with love</span><span class="fr">fait avec amour</span><span class="pt">feito com carinho</span> · Erika Calasans · 2026</p>
 </footer>
+
+<script>
+(function(){
+  var L=['en','fr','pt'],T={en:'Erika Calasans | Portfolio',fr:'Erika Calasans | Portfolio',pt:'Erika Calasans | Portfólio'};
+  function set(l){
+    document.documentElement.setAttribute('data-lang',l);
+    document.documentElement.lang=l;
+    document.title=T[l];
+    var b=document.querySelectorAll('.lang button');
+    for(var i=0;i<b.length;i++){b[i].className=(b[i].getAttribute('data-l')===l)?'on':'';}
+    try{localStorage.setItem('lang',l);}catch(e){}
+  }
+  var s=null;try{s=localStorage.getItem('lang');}catch(e){}
+  var n=((navigator.language||'en')+'').slice(0,2);
+  set(L.indexOf(s)>-1?s:(L.indexOf(n)>-1?n:'en'));
+  var btns=document.querySelectorAll('.lang button');
+  for(var j=0;j<btns.length;j++){(function(x){x.addEventListener('click',function(){set(x.getAttribute('data-l'));});})(btns[j]);}
+})();
+</script>
 
 </body>
 </html>
