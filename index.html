@@ -37,6 +37,11 @@ h2{font-size:clamp(2.4rem,7vw,4.5rem);margin-bottom:30px}
 .card:nth-child(odd){transform:rotate(-1deg)}.card:nth-child(even){transform:rotate(1deg)}
 .card h3{font-size:1.6rem;margin-bottom:6px}
 .tag{display:inline-block;background:var(--beige);padding:3px 12px;border-radius:20px;font-size:.8rem;margin:3px 2px 8px}
+.photos{display:flex;gap:14px;margin-top:14px;max-width:340px}
+.photos img{flex:1;min-width:0;width:calc(50% - 7px);height:190px;object-fit:cover;border:6px solid #fff;box-shadow:0 5px 12px #0003;border-radius:2px}
+.photos img:nth-child(odd){transform:rotate(-2deg)}.photos img:nth-child(even){transform:rotate(2deg)}
+.card .award{display:block;width:100%;height:230px;object-fit:cover;object-position:center 40%;border:6px solid #fff;box-shadow:0 4px 10px #0003;margin-bottom:12px;transform:rotate(-1deg)}
+.beige .tag{background:var(--cream)}.beige .card .tag{background:var(--beige)}
 .card p,.card li{font-size:.95rem;line-height:1.55}.card ul{padding-left:18px}
 .tape{position:absolute;top:-12px;left:30%;width:90px;height:24px;background:#00b4d899;transform:rotate(-4deg)}
 .table{background:var(--cream);color:var(--ink);padding:24px;max-width:520px;box-shadow:0 5px 12px #0004}
@@ -61,6 +66,7 @@ footer{text-align:center;padding:50px 20px}
 <a href="#sobre"><span class="en">about me</span><span class="fr">à propos</span><span class="pt">sobre mim</span></a>
 <a href="#formacao"><span class="en">education</span><span class="fr">formation</span><span class="pt">formação</span></a>
 <a href="#experiencia"><span class="en">experience</span><span class="fr">expérience</span><span class="pt">experiência</span></a>
+<a href="#habilidades"><span class="en">skills</span><span class="fr">compétences</span><span class="pt">habilidades</span></a>
 <a href="#projetos"><span class="en">projects</span><span class="fr">projets</span><span class="pt">projetos</span></a>
 <a href="#artigos"><span class="en">articles</span><span class="fr">articles</span><span class="pt">artigos</span></a>
 <a href="#voluntariado"><span class="en">volunteering</span><span class="fr">bénévolat</span><span class="pt">voluntariado</span></a>
@@ -74,6 +80,7 @@ footer{text-align:center;padding:50px 20px}
       <h1><span class="en">Portfolio</span><span class="fr">Portfolio</span><span class="pt">Portfólio</span></h1>
       <div class="script">Erika Calasans</div>
       <p class="hand" style="margin-top:10px"><span class="en">Electronic &amp; Electrical Engineering</span><span class="fr">Génie électronique et électrique</span><span class="pt">Engenharia Eletrônica e Elétrica</span> · Toulouse 🇫🇷 · Natal/RN 🇧🇷</p>
+      <p class="hand" style="margin-top:8px;color:#00749a;font-weight:700"><span class="en">Seeking an internship in France from June 2027 ✨</span><span class="fr">À la recherche d'un stage en France à partir de juin 2027 ✨</span><span class="pt">Buscando estágio na França a partir de junho de 2027 ✨</span></p>
       <div class="barcode"></div>
     </div>
     <div class="photo" role="img" aria-label="Erika Calasans" style="background-image:url(foto.JPG);background-size:cover;background-position:center 20%"></div>
@@ -138,19 +145,57 @@ footer{text-align:center;padding:50px 20px}
   <div class="timeline">
     <div class="item">
       <h3><span class="en">ISI-ER · SENAI Institute for Renewable Energies</span><span class="fr">ISI-ER · Institut SENAI des énergies renouvelables</span><span class="pt">ISI-ER · Instituto SENAI de Energias Renováveis</span></h3>
-      <p class="big"><span class="en">Research and development</span><span class="fr">Recherche et développement</span><span class="pt">Pesquisa e desenvolvimento</span></p>
+      <p class="big"><span class="en">Research &amp; development intern</span><span class="fr">Stagiaire en recherche et développement</span><span class="pt">Estagiária em pesquisa e desenvolvimento</span></p>
+      <p style="line-height:1.6;margin-bottom:8px">
+        <span class="en">I worked with renewable energy (solar and wind), focusing on green hydrogen production and storage. My work covered system optimization and the performance analysis of PV modules according to ISO standards, using MATLAB, Excel and Python for research and development, as well as Heliocentris laboratory systems.</span>
+        <span class="fr">J'ai travaillé sur les énergies renouvelables (solaire et éolien), avec un focus sur la production et le stockage d'hydrogène vert : optimisation de systèmes et analyse des performances de modules PV selon les normes ISO, avec MATLAB, Excel et Python pour la recherche et développement, ainsi que sur des systèmes de laboratoire Heliocentris.</span>
+        <span class="pt">Trabalhei com energias renováveis (solar e eólica), com foco na produção e no armazenamento de hidrogênio verde: otimização de sistemas e análise de desempenho de módulos fotovoltaicos conforme normas ISO, usando MATLAB, Excel e Python voltados à pesquisa e ao desenvolvimento, além de sistemas de laboratório da Heliocentris.</span>
+      </p>
+      <p style="font-size:.85rem;line-height:1.5;margin-bottom:10px;opacity:.85">
+        <span class="en"><b>Heliocentris:</b> company in energy and education that develops energy management systems, hybrid solutions and teaching equipment for fuel cells, hydrogen, solar and wind energy.</span>
+        <span class="fr"><b>Heliocentris :</b> entreprise dans l'énergie et l'éducation, qui développe des systèmes de gestion de l'énergie, des solutions hybrides et des équipements pédagogiques pour les piles à combustible, l'hydrogène, le solaire et l'éolien.</span>
+        <span class="pt"><b>Heliocentris:</b> empresa de energia e educação que desenvolve sistemas de gestão de energia, soluções híbridas e equipamentos didáticos voltados a células a combustível, hidrogênio, energia solar e eólica.</span>
+      </p>
       <p>
         <span class="tag"><span class="en">Low-carbon H₂ production and storage</span><span class="fr">Production et stockage d'H₂ bas carbone</span><span class="pt">Produção e armazenamento de H₂ de baixo carbono</span></span>
         <span class="tag"><span class="en">Curtailment</span><span class="fr">Curtailment (écrêtement)</span><span class="pt">Curtailment</span></span>
         <span class="tag"><span class="en">Solar energy</span><span class="fr">Énergie solaire</span><span class="pt">Energia solar</span></span>
         <span class="tag"><span class="en">Wind energy</span><span class="fr">Énergie éolienne</span><span class="pt">Energia eólica</span></span>
       </p>
+      <div class="photos">
+        <img src="senai-lab.jpg" alt="Erika working on a Heliocentris energy management system at the ISI-ER laboratory" loading="lazy">
+        <img src="senai-campo.jpg" alt="Erika at a photovoltaic solar plant, with helmet and safety glasses" loading="lazy">
+      </div>
     </div>
     <div class="item">
       <h3>LARS / nPITI · IMD – UFRN</h3>
       <p class="big"><span class="en">Academic research in assistive robotics</span><span class="fr">Recherche académique en robotique d'assistance</span><span class="pt">Pesquisa acadêmica em robótica assistiva</span></p>
       <p><span class="en">Embedded sensing systems for rehabilitation monitoring and mobility assistance.</span><span class="fr">Systèmes embarqués de capteurs pour le suivi de la rééducation et l'aide à la mobilité.</span><span class="pt">Sistemas embarcados de sensoriamento para monitoramento de reabilitação e assistência à mobilidade.</span></p>
     </div>
+  </div>
+</section>
+
+<section id="habilidades">
+  <h2><span class="en">Skills</span><span class="fr">Compétences</span><span class="pt">Habilidades</span></h2>
+  <div class="grid">
+    <div class="card"><div class="tape"></div>
+      <h3><span class="en">Tools &amp; software</span><span class="fr">Outils et logiciels</span><span class="pt">Ferramentas e softwares</span></h3>
+      <p><span class="tag" style="font-size:.95rem">MATLAB</span><span class="tag" style="font-size:.95rem">Python</span><span class="tag" style="font-size:.95rem">ADS</span><span class="tag" style="font-size:.95rem">Excel</span><span class="tag" style="font-size:.95rem">C / C++</span><span class="tag" style="font-size:.95rem">Git / GitHub</span><span class="tag" style="font-size:.95rem">LaTeX</span><span class="tag" style="font-size:.95rem">Microsoft Office (Word, PowerPoint)</span></p></div>
+    <div class="card"><div class="tape"></div>
+      <h3><span class="en">Technical areas</span><span class="fr">Domaines techniques</span><span class="pt">Áreas técnicas</span></h3>
+      <p>
+        <span class="tag" style="font-size:.95rem"><span class="en">Communication systems</span><span class="fr">Systèmes de communication</span><span class="pt">Sistemas de comunicação</span></span>
+        <span class="tag" style="font-size:.95rem"><span class="en">Electronics</span><span class="fr">Électronique</span><span class="pt">Eletrônica</span></span>
+        <span class="tag" style="font-size:.95rem"><span class="en">Green hydrogen (electrolysis, PEM fuel cells)</span><span class="fr">Hydrogène vert (électrolyse, piles PEM)</span><span class="pt">Hidrogênio verde (eletrólise, células PEM)</span></span>
+        <span class="tag" style="font-size:.95rem"><span class="en">PV modules (ISO standards)</span><span class="fr">Modules PV (normes ISO)</span><span class="pt">Módulos FV (normas ISO)</span></span>
+        <span class="tag" style="font-size:.95rem"><span class="en">Renewable systems optimization</span><span class="fr">Optimisation de systèmes renouvelables</span><span class="pt">Otimização de sistemas renováveis</span></span>
+        <span class="tag" style="font-size:.95rem"><span class="en">Microcontrollers</span><span class="fr">Microcontrôleurs</span><span class="pt">Microcontroladores</span></span>
+        <span class="tag" style="font-size:.95rem"><span class="en">Bench instruments (oscilloscope, spectrum analyzer)</span><span class="fr">Instruments de laboratoire (oscilloscope, analyseur de spectre)</span><span class="pt">Instrumentos de bancada (osciloscópio, analisador de espectro)</span></span>
+        <span class="tag" style="font-size:.95rem"><span class="en">Technical writing</span><span class="fr">Rédaction d'articles techniques</span><span class="pt">Redação de artigos técnicos</span></span>
+      </p></div>
+    <div class="card"><div class="tape"></div>
+      <h3><span class="en">Languages</span><span class="fr">Langues</span><span class="pt">Idiomas</span></h3>
+      <p><span class="tag" style="font-size:.95rem"><span class="en">Portuguese · native</span><span class="fr">Portugais · langue maternelle</span><span class="pt">Português · nativo</span></span><span class="tag" style="font-size:.95rem"><span class="en">English · C1</span><span class="fr">Anglais · C1</span><span class="pt">Inglês · C1</span></span><span class="tag" style="font-size:.95rem"><span class="en">French · B1</span><span class="fr">Français · B1</span><span class="pt">Francês · B1</span></span></p></div>
   </div>
 </section>
 
@@ -164,13 +209,17 @@ footer{text-align:center;padding:50px 20px}
         <li><span class="en">Support for the academic community</span><span class="fr">Soutien à la communauté académique</span><span class="pt">Auxílio à comunidade acadêmica</span></li>
         <li><span class="en">Organizing events and workshops</span><span class="fr">Organisation d'événements et d'ateliers</span><span class="pt">Organização de eventos e workshops</span></li>
         <li><span class="en">Bringing electrical engineering to schools and the community</span><span class="fr">Le génie électrique dans les écoles et la communauté</span><span class="pt">Levar a engenharia elétrica para as escolas e a comunidade</span></li>
-      </ul></div>
+      </ul>
+      <div class="photos" style="margin-top:16px">
+        <img src="petee-erika.jpg" alt="Erika wearing the PETEE Electrical Engineering polo shirt" style="object-position:62% 20%" loading="lazy">
+        <img src="petee-grupo.jpg" alt="PETEE group photo at an event" style="object-position:55% 8%" loading="lazy">
+      </div></div>
     <div class="card"><div class="tape"></div><h3>Potiguar Rocket Design</h3><span class="tag">PRD · UFRN</span>
       <p><span class="en">On the teaching committee, I bring aerospace and rocketry knowledge to public schools. 🚀</span><span class="fr">Au sein du comité d'enseignement, j'apporte des connaissances aérospatiales et sur les fusées aux écoles publiques. 🚀</span><span class="pt">No comitê de ensino, levo conhecimento aeroespacial e de foguetes para escolas públicas. 🚀</span></p></div>
     <div class="card"><div class="tape"></div>
       <h3><span class="en">PV Modules</span><span class="fr">Modules PV</span><span class="pt">Módulos FV</span></h3>
       <span class="tag"><span class="en">Solar energy</span><span class="fr">Énergie solaire</span><span class="pt">Energia solar</span></span>
-      <p><span class="en">Performance analysis of photovoltaic modules.</span><span class="fr">Analyse des performances de modules photovoltaïques.</span><span class="pt">Análise de desempenho de módulos fotovoltaicos.</span></p></div>
+      <p><span class="en">Performance analysis of photovoltaic modules according to ISO standards.</span><span class="fr">Analyse des performances de modules photovoltaïques selon les normes ISO.</span><span class="pt">Análise de desempenho de módulos fotovoltaicos conforme normas ISO.</span></p></div>
     <div class="card"><div class="tape"></div>
       <h3><span class="en">Renewable Systems</span><span class="fr">Systèmes renouvelables</span><span class="pt">Sistemas Renováveis</span></h3>
       <span class="tag"><span class="en">Energy</span><span class="fr">Énergie</span><span class="pt">Energia</span></span>
@@ -204,14 +253,17 @@ footer{text-align:center;padding:50px 20px}
       <span class="tag">Natal/RN</span>
       <p><span class="en">A Seventh-day Adventist Church program focused on the cultural, social, physical, and spiritual development of children and teenagers aged 10 to 15, with no religious restrictions.</span><span class="fr">Programme de l'Église adventiste du septième jour axé sur le développement culturel, social, physique et spirituel d'enfants et d'adolescents de 10 à 15 ans, sans restriction de religion.</span><span class="pt">Programa da Igreja Adventista do Sétimo Dia voltado ao desenvolvimento cultural, social, físico e espiritual de crianças e adolescentes de 10 a 15 anos, sem restrição de religião.</span></p></div>
     <div class="card" style="background:var(--cream)"><div class="tape"></div>
+      <img class="award" src="premio-iel.jpg" alt="Erika receiving the IEL Talent Award 2025, regional stage, in Natal/RN" loading="lazy">
       <h3><span class="en">🏆 IEL Talent Award 2025</span><span class="fr">🏆 Prix IEL des Talents 2025</span><span class="pt">🏆 Prêmio IEL de Talentos 2025</span></h3>
-      <span class="tag"><span class="en">IEL/RN · 2nd place</span><span class="fr">IEL/RN · 2e place</span><span class="pt">IEL/RN · 2º lugar</span></span>
+      <span class="tag"><span class="en">IEL/RN · 2nd place, Innovative Intern (micro/small company)</span><span class="fr">IEL/RN · 2e place, Stagiaire innovante (micro/petite entreprise)</span><span class="pt">IEL/RN · 2º lugar, Estagiário Inovador (micro/pequeno porte)</span></span>
+      <span class="tag"><span class="en">Regional stage · Natal/RN · Aug 2025</span><span class="fr">Étape régionale · Natal/RN · août 2025</span><span class="pt">Etapa regional · Natal/RN · ago. 2025</span></span>
       <p><span class="en">"Pilot Electrolysis Plant for Valorizing the Low-Carbon Hydrogen Chain".</span><span class="fr">« Usine pilote d'électrolyse pour la valorisation de la chaîne de l'hydrogène bas carbone ».</span><span class="pt">"Planta Piloto de Eletrólise para Valoração da Cadeia de Hidrogênio de Baixo Carbono".</span></p></div>
   </div>
 </section>
 
 <footer id="contato" class="dark">
   <h2 class="script" style="text-transform:none"><span class="en">Let's talk?</span><span class="fr">On discute ?</span><span class="pt">Vamos conversar?</span></h2>
+  <p class="hand" style="margin-bottom:10px"><span class="en">Open to internship opportunities in France from June 2027.</span><span class="fr">Ouverte aux opportunités de stage en France à partir de juin 2027.</span><span class="pt">Aberta a oportunidades de estágio na França a partir de junho de 2027.</span></p>
   <a class="btn" href="curriculo.pdf"><span class="en">download my CV</span><span class="fr">télécharger mon CV</span><span class="pt">baixar currículo</span></a>
   <a class="btn" href="mailto:erika.fernandes.barros@gmail.com">e-mail</a>
   <a class="btn" href="https://www.linkedin.com/in/erikafernandes19" target="_blank" rel="noopener">LinkedIn</a>
